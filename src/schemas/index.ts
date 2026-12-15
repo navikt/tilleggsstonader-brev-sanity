@@ -11,6 +11,7 @@ import { felles } from './ytelse/felles';
 import { flyttingTSO } from './ytelse/flyttingTSO';
 import { flyttingTSR } from './ytelse/flyttingTSR';
 import { laremidler } from './ytelse/laremidler';
+import { reiseArbeid } from './ytelse/reiseArbeid';
 import { reiseOppstartAvslutningHjemreiserTSO } from './ytelse/reiseOppstartAvslutningHjemreiserTSO';
 import { reiseOppstartAvslutningHjemreiserTSR } from './ytelse/reiseOppstartAvslutningHjemreiserTSR';
 import { reiseTilSamlingTSO } from './ytelse/reiseTilSamlingTSO';
@@ -28,6 +29,7 @@ export const schemaTypes = [
   ...flyttingTSR(),
   ...reiseOppstartAvslutningHjemreiserTSO(),
   ...reiseOppstartAvslutningHjemreiserTSR(),
+  ...reiseArbeid(),
   ...felles(),
   Delmal,
   Fritekstområde,

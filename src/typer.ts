@@ -36,6 +36,7 @@ export enum Ytelse {
   FLYTTING_TSR = 'FLYTTING_TSR',
   REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSO = 'REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSO',
   REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSR = 'REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSR',
+  REISE_ARBEID = 'REISE_ARBEID',
   FELLES = 'FELLES',
 }
 
@@ -52,6 +53,7 @@ export const ytelseTittel: Record<Ytelse, string> = {
   REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSO: 'Reise oppstart/avslutning/hjemreiser folketrygdloven',
   REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSR:
     'Reise oppstart/avslutning/hjemreiser arbeidsmarkedsloven',
+  REISE_ARBEID: 'Reise for å komme i arbeid',
   FELLES: 'Felles',
 };
 
