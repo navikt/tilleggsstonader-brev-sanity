@@ -94,6 +94,13 @@ export const structure = (S: StructureBuilder, _context: StructureResolverContex
         lagTypemappe(Ytelse.REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSR, Resultat.REVURDERING),
         lagTypemappe(Ytelse.REISE_OPPSTART_AVSLUTNING_HJEMREISER_TSR, Resultat.OPPHOR),
       ]),
+      lagYtelsemappe(Ytelse.REISE_ARBEID, [
+        lagTypemappe(Ytelse.REISE_ARBEID, Resultat.INNVILGET),
+        lagTypemappe(Ytelse.REISE_ARBEID, Resultat.AVSLAG),
+        lagTypemappe(Ytelse.REISE_ARBEID, Resultat.FRITTSTAENDE),
+        lagTypemappe(Ytelse.REISE_ARBEID, Resultat.REVURDERING),
+        lagTypemappe(Ytelse.REISE_ARBEID, Resultat.OPPHOR),
+      ]),
       S.divider(),
       lagYtelsemappe(Ytelse.FELLES, [lagTypemappe(Ytelse.FELLES, Resultat.FRITTSTAENDE)]),
       S.divider(),
